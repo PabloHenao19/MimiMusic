@@ -1,67 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+<div align="center">
 
-## Getting Started
+# 🎵 MimiMusic
 
-First, run the development server:
+### Aplicación de música moderna inspirada en Spotify
+
+<img src="https://skillicons.dev/icons?i=vite,react,ts,tailwind&theme=dark" />
+
+</div>
+
+---
+
+## 📋 Descripción
+
+**MimiMusic** es una aplicación de música moderna y personalizada que ofrece una experiencia de escucha intuitiva, con reproductor completo, organización por playlists y exploración de géneros y artistas. Construida como SPA con Vite y React Router, con identidad propia de Mimi Corporation.
+
+## ✨ Características
+
+- 🎵 **Reproductor completo** — play/pause, siguiente/anterior, shuffle y repeat
+- 📊 **Barra de progreso interactiva** y control de volumen
+- 📂 **Playlists y organización por categorías**
+- 🔍 **Búsqueda rápida** de canciones y artistas
+- 🌟 **Exploración por géneros, artistas top y canciones recientes**
+- ❤️ **Sistema de favoritos**
+- 🌓 **Tema claro/oscuro** (next-themes)
+- 🎨 **Interfaz moderna y responsiva**
+
+## 🛠️ Stack Tecnológico
+
+| Categoría | Tecnología |
+|---|---|
+| Build tool | Vite 5 |
+| Lenguaje | TypeScript |
+| UI | React 18, Tailwind CSS, Radix UI |
+| Enrutamiento | React Router DOM 7 |
+
+## 🚀 Instalación
 
 ```bash
+git clone https://github.com/PabloHenao19/MimiMusic.git
+cd MimiMusic
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📦 Scripts disponibles
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+| Comando | Descripción |
+|---|---|
+| `npm run dev` | Inicia el servidor de desarrollo (Vite) |
+| `npm run build` | Compila la app para producción |
+| `npm run preview` | Previsualiza el build de producción |
+| `npm run lint` | Ejecuta el linter |
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+## 👤 Autor
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
-
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
-
-MimiMusic 🎵
-
-MimiMusic es una aplicación de música moderna y personalizada, diseñada para ofrecer una experiencia de escucha intuitiva y divertida. Combina diseño atractivo y funcionalidades básicas para reproducir música, crear listas y explorar nuevos sonidos. Inspirada en tus gustos y proyectos, con identidad propia de Mimi Corporation.
-
-🚀 Características principales
-
-🎵 Reproducción de música en tiempo real
-
-🎨 Interfaz amigable y moderna (mockup listo y responsive)
-
-📂 Organización de canciones por listas y categorías
-
-🔍 Funcionalidad de búsqueda rápida
-
-💡 Diseño inspirado en la identidad de Mimi Corporation
-
-💻 Tecnologías utilizadas
-Framework y herramientas de frontend
-
-React 19.2.0 – Biblioteca de interfaz de usuario
-
-TypeScript 5.x – Seguridad de tipos
-
-Vite 5.4.x – Herramienta de compilación y servidor de desarrollo
-
-React Router DOM 6.x – Enrutamiento del lado del cliente
+**Pablo Henao** — [GitHub](https://github.com/PabloHenao19) · [henaopablo16@gmail.com](mailto:henaopablo16@gmail.com)
